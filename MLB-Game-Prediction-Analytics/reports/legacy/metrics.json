@@ -1,0 +1,101 @@
+{
+  "games_total": 17875,
+  "season_counts": {
+    "2018": 2429,
+    "2019": 2425,
+    "2020": 896,
+    "2021": 2421,
+    "2022": 2429,
+    "2023": 2423,
+    "2024": 2426,
+    "2025": 2426
+  },
+  "train_games": 13023,
+  "validation_games": 2426,
+  "test_games": 2426,
+  "selected_model": "Logistic regression",
+  "validation": {
+    "Logistic regression": {
+      "accuracy": 0.5486397361912614,
+      "roc_auc": 0.5759526338726371,
+      "brier": 0.24520249208490436,
+      "log_loss": 0.6833885600232178
+    },
+    "Random forest": {
+      "accuracy": 0.542868920032976,
+      "roc_auc": 0.5653344092171924,
+      "brier": 0.24584385704152364,
+      "log_loss": 0.6846291275168258
+    },
+    "Gradient boosting": {
+      "accuracy": 0.5362737015663643,
+      "roc_auc": 0.5658805224165169,
+      "brier": 0.246069081275094,
+      "log_loss": 0.6851349073246215
+    }
+  },
+  "test": {
+    "Historical home-win rate": {
+      "accuracy": 0.5424567188788129,
+      "roc_auc": 0.5,
+      "brier": 0.2483541650553897,
+      "log_loss": 0.689852642768415
+    },
+    "Elo": {
+      "accuracy": 0.5614179719703215,
+      "roc_auc": 0.5675480571757168,
+      "brier": 0.24711696596389454,
+      "log_loss": 0.6876042888250979
+    },
+    "Logistic regression": {
+      "accuracy": 0.5577081615828524,
+      "roc_auc": 0.5668258303896602,
+      "brier": 0.24449566969481445,
+      "log_loss": 0.6818982848943149
+    }
+  },
+  "yankees_games": 162,
+  "yankees_test": {
+    "Historical home-win rate": {
+      "accuracy": 0.5370370370370371,
+      "roc_auc": 0.5380162703379224,
+      "brier": 0.24867866539221686,
+      "log_loss": 0.6905024206588269
+    },
+    "Elo": {
+      "accuracy": 0.5864197530864198,
+      "roc_auc": 0.5938673341677096,
+      "brier": 0.2382631707077436,
+      "log_loss": 0.6697678542159189
+    },
+    "Logistic regression": {
+      "accuracy": 0.6172839506172839,
+      "roc_auc": 0.5979349186483104,
+      "brier": 0.23908711346600978,
+      "log_loss": 0.6712055624405897
+    }
+  },
+  "historical_home_win_rate": 0.5299372127645803,
+  "brier_improvement_date_bootstrap": {
+    "Historical home-win rate": {
+      "estimate": 0.003858495360575328,
+      "ci95": [
+        0.0011752256130672688,
+        0.006491619913190702
+      ]
+    },
+    "Elo": {
+      "estimate": 0.0026212962690801114,
+      "ci95": [
+        0.0007296394340376647,
+        0.004581646642703509
+      ]
+    }
+  },
+  "validation_without_schedule_features": {
+    "accuracy": 0.549876339653751,
+    "roc_auc": 0.5758477692433404,
+    "brier": 0.24519627331604524,
+    "log_loss": 0.6833763581492974
+  }
+}

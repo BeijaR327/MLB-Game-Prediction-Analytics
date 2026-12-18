@@ -1,0 +1,276 @@
+{
+  "games_total": 20303,
+  "season_counts": {
+    "2018": 2429,
+    "2019": 2425,
+    "2020": 896,
+    "2021": 2421,
+    "2022": 2429,
+    "2023": 2423,
+    "2024": 2426,
+    "2025": 2426,
+    "2026": 2428
+  },
+  "source_matching": {
+    "matched_games": 20269,
+    "eligible_mlb_games": 20303,
+    "match_rate": 0.9983253706348816,
+    "unmatched_games": 34
+  },
+  "features": [
+    "elo_home_prob",
+    "win_pct_diff",
+    "win_pct_10_diff",
+    "run_diff_10_diff",
+    "runs_scored_10_diff",
+    "runs_allowed_10_diff",
+    "rest_days_diff",
+    "games_7_diff",
+    "games_14_diff",
+    "home_games_played",
+    "away_games_played",
+    "season_progress",
+    "obp_10_diff",
+    "slg_10_diff",
+    "pitch_kbb_10_diff",
+    "errors_10_diff",
+    "relief_appearances_3_diff"
+  ],
+  "train_games": 15449,
+  "validation_games": 2426,
+  "test_games": 2428,
+  "selected_model": "Logistic regression",
+  "validation": {
+    "Logistic regression": {
+      "accuracy": 0.56760098928277,
+      "roc_auc": 0.5744369369369369,
+      "brier": 0.2436196063764168,
+      "log_loss": 0.6801054007192311
+    },
+    "Random forest": {
+      "accuracy": 0.5589447650453421,
+      "roc_auc": 0.5660895698129741,
+      "brier": 0.2448750906107793,
+      "log_loss": 0.6827081531633902
+    },
+    "Gradient boosting": {
+      "accuracy": 0.5593569661995054,
+      "roc_auc": 0.5638701771680494,
+      "brier": 0.2452034593622369,
+      "log_loss": 0.683432643783662
+    }
+  },
+  "test": {
+    "Historical home rate": {
+      "accuracy": 0.528830313014827,
+      "roc_auc": 0.5,
+      "brier": 0.24917668697155781,
+      "log_loss": 0.6914996917390176
+    },
+    "Record only": {
+      "accuracy": 0.5448929159802306,
+      "roc_auc": 0.5511996764917326,
+      "brier": 0.2475165784149864,
+      "log_loss": 0.6882086332323671
+    },
+    "Elo": {
+      "accuracy": 0.5387149917627677,
+      "roc_auc": 0.5521820469250376,
+      "brier": 0.25060052943181454,
+      "log_loss": 0.695212231962837
+    },
+    "Schedule/history": {
+      "accuracy": 0.5477759472817133,
+      "roc_auc": 0.5521527732392217,
+      "brier": 0.24726529754815307,
+      "log_loss": 0.6876479122895318
+    },
+    "Extended Logistic regression": {
+      "accuracy": 0.5473640856672158,
+      "roc_auc": 0.5557377785765636,
+      "brier": 0.24682444324207328,
+      "log_loss": 0.6867536148918341
+    }
+  },
+  "brier_improvement_date_bootstrap": {
+    "Historical home rate": {
+      "estimate": 0.0023522437294844233,
+      "ci95": [
+        -0.00035299501218638216,
+        0.005165243962477775
+      ]
+    },
+    "Record only": {
+      "estimate": 0.0006921351729130659,
+      "ci95": [
+        -0.0007940538331643541,
+        0.0021698900155554045
+      ]
+    },
+    "Elo": {
+      "estimate": 0.0037760861897412484,
+      "ci95": [
+        0.0017301845511448724,
+        0.005827468536380715
+      ]
+    },
+    "Schedule/history": {
+      "estimate": 0.00044085430607976507,
+      "ci95": [
+        -0.0004123561060568472,
+        0.001262314758854915
+      ]
+    }
+  },
+  "similar_record_games": 427,
+  "similar_record_metrics": {
+    "Historical home rate": {
+      "n": 427,
+      "accuracy": 0.5339578454332553,
+      "brier": 0.2488522540112645,
+      "log_loss": 0.690849957834358,
+      "mean_probability": 0.5316363636363636,
+      "observed_rate": 0.5339578454332553,
+      "roc_auc": 0.5
+    },
+    "Record only": {
+      "n": 427,
+      "accuracy": 0.5339578454332553,
+      "brier": 0.24939322574057737,
+      "log_loss": 0.6919375000290416,
+      "mean_probability": 0.5335916821571184,
+      "observed_rate": 0.5339578454332553,
+      "roc_auc": 0.4686260248611479
+    },
+    "Elo": {
+      "n": 427,
+      "accuracy": 0.5081967213114754,
+      "brier": 0.25324067322492405,
+      "log_loss": 0.6997071960835859,
+      "mean_probability": 0.5552383743041915,
+      "observed_rate": 0.5339578454332553,
+      "roc_auc": 0.4615842369743454
+    },
+    "Schedule/history": {
+      "n": 427,
+      "accuracy": 0.5409836065573771,
+      "brier": 0.25086368600730635,
+      "log_loss": 0.6948907716921662,
+      "mean_probability": 0.5369550530427782,
+      "observed_rate": 0.5339578454332553,
+      "roc_auc": 0.46590408181257165
+    },
+    "Extended Logistic regression": {
+      "n": 427,
+      "accuracy": 0.5339578454332553,
+      "brier": 0.25008838140362155,
+      "log_loss": 0.6933438062200847,
+      "mean_probability": 0.5392807405873719,
+      "observed_rate": 0.5339578454332553,
+      "roc_auc": 0.4940932733844662
+    }
+  },
+  "yankees_games": 161,
+  "yankees_test": {
+    "Historical home rate": {
+      "accuracy": 0.4968944099378882,
+      "roc_auc": 0.49731182795698925,
+      "brier": 0.2511973586571532,
+      "log_loss": 0.695546441191138
+    },
+    "Record only": {
+      "accuracy": 0.5403726708074534,
+      "roc_auc": 0.47027197975964574,
+      "brier": 0.24952573018822566,
+      "log_loss": 0.6922906878918572
+    },
+    "Elo": {
+      "accuracy": 0.4968944099378882,
+      "roc_auc": 0.4559614168247945,
+      "brier": 0.2589048770772188,
+      "log_loss": 0.711848952982207
+    },
+    "Schedule/history": {
+      "accuracy": 0.5279503105590062,
+      "roc_auc": 0.46734661606578115,
+      "brier": 0.251172837658884,
+      "log_loss": 0.695522110410804
+    },
+    "Extended Logistic regression": {
+      "accuracy": 0.5093167701863354,
+      "roc_auc": 0.4747786211258696,
+      "brier": 0.2507682903925345,
+      "log_loss": 0.6947744216694354
+    }
+  },
+  "yankees_expected_wins": 90.00891313812431,
+  "yankees_actual_wins": 93,
+  "max_model_record_gap_similar_record": 0.11247244776227555,
+  "favorite_upsets": 1099,
+  "feature_experiments": [
+    {
+      "feature_set": "Record only",
+      "n_features": 1,
+      "validation_log_loss": 0.683865971667596,
+      "test_log_loss": 0.6882086332323671,
+      "test_brier": 0.2475165784149864
+    },
+    {
+      "feature_set": "Record + Elo",
+      "n_features": 2,
+      "validation_log_loss": 0.6822207688229573,
+      "test_log_loss": 0.6877298234965582,
+      "test_brier": 0.24728395821541257
+    },
+    {
+      "feature_set": "Schedule/history",
+      "n_features": 12,
+      "validation_log_loss": 0.6818982848943149,
+      "test_log_loss": 0.6876479122895318,
+      "test_brier": 0.24726529754815307
+    },
+    {
+      "feature_set": "Plus offense",
+      "n_features": 14,
+      "validation_log_loss": 0.6816036962697803,
+      "test_log_loss": 0.6873697110907948,
+      "test_brier": 0.24712596662482333
+    },
+    {
+      "feature_set": "Plus pitching",
+      "n_features": 14,
+      "validation_log_loss": 0.6804053003783217,
+      "test_log_loss": 0.687456470400365,
+      "test_brier": 0.24717571855653625
+    },
+    {
+      "feature_set": "All features",
+      "n_features": 17,
+      "validation_log_loss": 0.6801054007192311,
+      "test_log_loss": 0.6867536148918341,
+      "test_brier": 0.24682444324207328
+    }
+  ],
+  "validation_group_ablation": [
+    {
+      "removed_group": "Remove season strength",
+      "validation_log_loss": 0.6826738272633424,
+      "delta_vs_full": 0.0025684265441112686
+    },
+    {
+      "removed_group": "Remove recent form",
+      "validation_log_loss": 0.6805118403465241,
+      "delta_vs_full": 0.0004064396272930315
+    },
+    {
+      "removed_group": "Remove schedule/load",
+      "validation_log_loss": 0.6801031534482853,
+      "delta_vs_full": -2.2472709457765916e-06
+    },
+    {
+      "removed_group": "Remove offense/pitching/defense box rates",
+      "validation_log_loss": 0.6818865128011761,
+      "delta_vs_full": 0.00178111208194498
+    }
+  ]
+}

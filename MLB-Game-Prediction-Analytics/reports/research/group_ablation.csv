@@ -1,0 +1,5 @@
+removed_group,validation_log_loss,delta_vs_full
+Remove season strength,0.6826738272633424,0.0025684265441112686
+Remove recent form,0.6805118403465241,0.0004064396272930315
+Remove schedule/load,0.6801031534482853,-2.2472709457765916e-06
+Remove offense/pitching/defense box rates,0.6818865128011761,0.00178111208194498
